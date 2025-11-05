@@ -68,3 +68,22 @@ def predict_fake(text):
 # Example usage
 new_text = "Win a brand new car just by clicking this link!"
 print(f"\nPrediction: '{new_text}' -> {predict_fake(new_text)}")
+
+out:-
+---
+confusion Matrix:
+[[1 0]
+ [2 0]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.33      1.00      0.50         1
+           1       0.00      0.00      0.00         2
+
+    accuracy                           0.33         3
+   macro avg       0.17      0.50      0.25         3
+weighted avg       0.11      0.33      0.17         3
+
+
+Prediction: 'Win a brand new car just by clicking this link!' -> Real
